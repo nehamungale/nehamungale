@@ -1,5 +1,3 @@
-# Neha Mungale
-
 Forward Deployed Engineer on GSK's Enterprise AI team in London. MSc AI for Biomedicine (UCL, Distinction).
 
 **I build the checks that let AI systems act on their own: permission gates, sandboxes, verifiers and evals.
