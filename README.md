@@ -18,7 +18,7 @@
 </td>
 <td width="33%" valign="top">
 <b><a href="https://github.com/nehamungale/astra">astra</a></b><br>
-<sub>Verifies an agent's tool results before accepting them.</sub>
+<sub>Verifies an agent's tool results before accepting them.<br><a href="https://astra-verifier.streamlit.app/">Live demo</a></sub>
 </td>
 </tr>
 <tr>
