@@ -17,6 +17,6 @@
 </tr>
 </table>
 
-<sub><a href="https://nehamungale.github.io/">nehamungale.github.io</a></sub>
+<sub><a href="https://nehamungale.github.io/">About me, my thesis and CV →</a></sub>
 
 </div>
