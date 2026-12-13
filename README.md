@@ -28,7 +28,7 @@
 </td>
 <td valign="top">
 <b><a href="https://github.com/nehamungale/sanctions-screening">sanctions-screening</a></b><br>
-<sub>Traceable screening that defers to a person when unsure.</sub>
+<sub>Traceable screening that defers to a person when unsure.<br><a href="https://nehamungale.github.io/sanctions-screening/?sample=1">Live demo</a></sub>
 </td>
 <td valign="top">
 <b><a href="https://github.com/nehamungale/llm_af_evo">llm_af_evo</a></b><br>
