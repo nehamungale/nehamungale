@@ -14,7 +14,7 @@
 </td>
 <td width="33%" valign="top">
 <b><a href="https://github.com/nehamungale/code-mode-lab">code-mode-lab</a></b><br>
-<sub>A sandboxed code-mode agent. The harness caught it faking results.</sub>
+<sub>A sandboxed code-mode agent. The harness caught it faking results.<br><a href="https://nehamungale.github.io/code-mode-lab/panel/">Live demo</a></sub>
 </td>
 <td width="33%" valign="top">
 <b><a href="https://github.com/nehamungale/astra">astra</a></b><br>
@@ -28,7 +28,7 @@
 </td>
 <td valign="top">
 <b><a href="https://github.com/nehamungale/sanctions-screening">sanctions-screening</a></b><br>
-<sub>Traceable screening that defers to a person when unsure.</sub>
+<sub>Traceable screening that defers to a person when unsure.<br><a href="https://nehamungale.github.io/sanctions-screening/?sample=1">Live demo</a></sub>
 </td>
 <td valign="top">
 <b><a href="https://github.com/nehamungale/llm_af_evo">llm_af_evo</a></b><br>
