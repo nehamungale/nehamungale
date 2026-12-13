@@ -10,10 +10,10 @@
 
 <table>
 <tr>
-<td align="center" width="25%"><b><a href="https://github.com/nehamungale/toolgate">toolgate</a></b><br><sub><a href="https://nehamungale.github.io/toolgate/">Watch it block an attack</a></sub></td>
-<td align="center" width="25%"><b><a href="https://github.com/nehamungale/code-mode-lab">code-mode-lab</a></b><br><sub><a href="https://nehamungale.github.io/code-mode-lab/panel/replay.html">Replay an agent run</a></sub></td>
-<td align="center" width="25%"><b><a href="https://github.com/nehamungale/astra">astra</a></b><br><sub><a href="https://astra-verifier.streamlit.app/">Run a verified pipeline</a></sub></td>
-<td align="center" width="25%"><b><a href="https://github.com/nehamungale/sanctions-screening">sanctions-screening</a></b><br><sub><a href="https://nehamungale.github.io/sanctions-screening/?sample=1&amp;screen=queue">Try the analyst queue</a></sub></td>
+<td align="center"><b><a href="https://github.com/nehamungale/toolgate">toolgate</a></b><br><sub><a href="https://nehamungale.github.io/toolgate/">Watch&nbsp;it&nbsp;block&nbsp;an&nbsp;attack</a></sub></td>
+<td align="center"><b><a href="https://github.com/nehamungale/code-mode-lab">code-mode-lab</a></b><br><sub><a href="https://nehamungale.github.io/code-mode-lab/panel/replay.html">Replay&nbsp;an&nbsp;agent&nbsp;run</a></sub></td>
+<td align="center"><b><a href="https://github.com/nehamungale/astra">astra</a></b><br><sub><a href="https://astra-verifier.streamlit.app/">Run&nbsp;a&nbsp;verified&nbsp;pipeline</a></sub></td>
+<td align="center"><b><a href="https://github.com/nehamungale/sanctions-screening">sanctions-screening</a></b><br><sub><a href="https://nehamungale.github.io/sanctions-screening/?sample=1&amp;screen=queue">Try&nbsp;the&nbsp;analyst&nbsp;queue</a></sub></td>
 </tr>
 </table>
 
