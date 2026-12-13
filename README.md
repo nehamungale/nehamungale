@@ -1,6 +1,6 @@
 <div align="center">
 
-### I build the checks that let AI agents act on their own
+### Navigating uncertainty: Bayesian optimisation, LangGraph agents, and the evals to trust them.
 
 <sub>gates · sandboxes · evals &nbsp;—&nbsp; FDE on GSK's Enterprise AI team · MSc AI for Biomedicine, UCL</sub>
 
