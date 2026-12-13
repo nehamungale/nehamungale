@@ -9,7 +9,7 @@ I measure whether they hold instead of assuming it.**
 
 | Project | The question | What it shows |
 |---|---|---|
-| toolgate *(going public soon)* | Which tool calls may an agent run without a person? | Risk ontology for 525 MCP tools, rules + local LLM cascade, LangGraph approval gate, rug-pull defence |
+| [toolgate](https://github.com/nehamungale/toolgate) ([live demo](https://nehamungale.github.io/toolgate/)) | Which tool calls may an agent run without a person? | Risk ontology for 525 MCP tools, rules + local LLM cascade, LangGraph approval gate, rug-pull defence |
 | [code-mode-lab](https://github.com/nehamungale/code-mode-lab) | Where does code mode actually help? | Docker sandbox with a checked host bridge; harness-counted evals caught an agent faking 0-experiment results |
 | [astra](https://github.com/nehamungale/astra) | Can an agent's tool result be verified? | Independent recomputation of Cytoscape network analyses before accepting them |
 
