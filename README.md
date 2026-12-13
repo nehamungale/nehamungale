@@ -1,6 +1,6 @@
 <div align="center">
 
-### Navigating uncertainty: Bayesian optimisation, LangGraph agents, and the evals to trust them.
+### Navigating uncertainty: Bayesian optimisation, LangGraph agents, reliable evals.
 
 <sub>gates · sandboxes · evals &nbsp;—&nbsp; FDE on GSK's Enterprise AI team · MSc AI for Biomedicine, UCL</sub>
 
